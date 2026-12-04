@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Svenja Thomsen-Albers",
+    "category": "PERSON"
+  },
+  {
+    "text": "30.06.1995",
+    "category": "DATUM"
+  },
+  {
+    "text": "Husum",
+    "category": "ORT"
+  },
+  {
+    "text": "Rathausplatz 4a, 25813 Husum",
+    "category": "ADRESSE"
+  },
+  {
+    "text": "47193058283",
+    "category": "STEUER_ID"
+  },
+  {
+    "text": "DE68 2105 0170 0012 3456 78",
+    "category": "IBAN"
+  },
+  {
+    "text": "NOLADE21SHO",
+    "category": "BIC"
+  },
+  {
+    "text": "NF-ST 95E",
+    "category": "KENNZEICHEN"
+  },
+  {
+    "text": "WBA8E9C51JK123456",
+    "category": "FIN"
+  },
+  {
+    "text": "S. Thomsen-Albers",
+    "category": "PERSON"
+  }
+]

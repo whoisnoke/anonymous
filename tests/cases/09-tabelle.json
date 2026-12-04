@@ -1,0 +1,50 @@
+[
+  {
+    "text": "KI-NB 112",
+    "category": "KENNZEICHEN"
+  },
+  {
+    "text": "WF0XXXGCDX8L23456",
+    "category": "FIN"
+  },
+  {
+    "text": "Niklas Brandt",
+    "category": "PERSON"
+  },
+  {
+    "text": "Holtenauer Str. 55, 24105 Kiel",
+    "category": "ADRESSE"
+  },
+  {
+    "text": "DE34 2005 0550 1234 5678 90",
+    "category": "IBAN"
+  },
+  {
+    "text": "KI NB 113",
+    "category": "KENNZEICHEN"
+  },
+  {
+    "text": "VF1RFB00X61234567",
+    "category": "FIN"
+  },
+  {
+    "text": "RD-JF 7",
+    "category": "KENNZEICHEN"
+  },
+  {
+    "text": "TMBJJ7NE4L0123456",
+    "category": "FIN"
+  },
+  {
+    "text": "Johanna Friedrichsen",
+    "category": "PERSON"
+  },
+  {
+    "text": "Am Markt 2, 24768 Rendsburg",
+    "category": "ADRESSE"
+  },
+  {
+    "text": "DE16 2175 0000 0987 6543 21",
+    "category": "IBAN"
+  }
+]

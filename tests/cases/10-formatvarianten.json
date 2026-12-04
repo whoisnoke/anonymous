@@ -1,0 +1,46 @@
+[
+  {
+    "text": "kai-uwe martensen",
+    "category": "PERSON"
+  },
+  {
+    "text": "DE68210501700012345678",
+    "category": "IBAN"
+  },
+  {
+    "text": "(0461) 31 31 31",
+    "category": "TELEFON"
+  },
+  {
+    "text": "0461-313132",
+    "category": "TELEFON"
+  },
+  {
+    "text": "+494614141",
+    "category": "TELEFON"
+  },
+  {
+    "text": "Kai-Uwe.Martensen@Mail.Example",
+    "category": "EMAIL"
+  },
+  {
+    "text": "TÖL A 42",
+    "category": "KENNZEICHEN"
+  },
+  {
+    "text": "M EL 77E",
+    "category": "KENNZEICHEN"
+  },
+  {
+    "text": "wvwzzz1jz3w386752",
+    "category": "FIN"
+  },
+  {
+    "text": "7.4.1990",
+    "category": "DATUM"
+  },
+  {
+    "text": "1990-04-07",
+    "category": "DATUM"
+  }
+]

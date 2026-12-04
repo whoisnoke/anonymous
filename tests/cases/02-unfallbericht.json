@@ -1,0 +1,54 @@
+[
+  {
+    "text": "Lea Brodersen",
+    "category": "PERSON"
+  },
+  {
+    "text": "14.03.1988",
+    "category": "DATUM"
+  },
+  {
+    "text": "Toosbüystraße 7\n24939 Flensburg",
+    "category": "ADRESSE"
+  },
+  {
+    "text": "FL-LB 1988",
+    "category": "KENNZEICHEN"
+  },
+  {
+    "text": "A7KX3P9",
+    "category": "EVB"
+  },
+  {
+    "text": "Malte Jessen",
+    "category": "PERSON"
+  },
+  {
+    "text": "02.09.1971",
+    "category": "DATUM"
+  },
+  {
+    "text": "Am Hang 3, 24955 Harrislee",
+    "category": "ADRESSE"
+  },
+  {
+    "text": "SL-MJ 71",
+    "category": "KENNZEICHEN"
+  },
+  {
+    "text": "0170 5551234",
+    "category": "TELEFON"
+  },
+  {
+    "text": "Brodersen",
+    "category": "PERSON"
+  },
+  {
+    "text": "Jessen",
+    "category": "PERSON"
+  },
+  {
+    "text": "Hansen",
+    "category": "PERSON"
+  }
+]

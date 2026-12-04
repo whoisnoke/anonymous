@@ -1,0 +1,30 @@
+[
+  {
+    "text": "Petersen",
+    "category": "PERSON"
+  },
+  {
+    "text": "Marlene",
+    "category": "PERSON"
+  },
+  {
+    "text": "21.01.2001",
+    "category": "DATUM"
+  },
+  {
+    "text": "Schleswig",
+    "category": "ORT"
+  },
+  {
+    "text": "F2310XY4K71",
+    "category": "FUEHRERSCHEIN"
+  },
+  {
+    "text": "03.08.2025",
+    "category": "DATUM"
+  },
+  {
+    "text": "602.1.2025.118734",
+    "category": "AKTENZEICHEN"
+  }
+]

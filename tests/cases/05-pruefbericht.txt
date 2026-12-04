@@ -1,0 +1,21 @@
+Prüfbericht Nr. 26-HU-118842 – Hauptuntersuchung nach § 29 StVZO
+
+Prüfstelle: Technische Prüfstelle Flensburg
+Prüfingenieur: Dipl.-Ing. Frank Lorenzen (Prüf-Nr. 4471)
+
+Fahrzeugdaten
+Hersteller/Typ: Volkswagen / Passat Variant
+Herstellerschlüssel: 0603   Typschlüssel: BHL
+FIN: WVWZZZ3CZLE045821
+Amtl. Kennzeichen: HH-AL 4021
+Erstzulassung: 15.05.2020
+Formular-Code: ZB1ANTRAG2026DE07
+Kilometerstand: 87.412 km
+
+Ergebnis: ohne festgestellte Mängel
+Nächste HU: 11/2028
+
+Bremswirkung Achse 1: 62 %, Achse 2: 58 %
+Reifendimension: 215/55 R17 94V
+
+Fahrzeughalter laut ZB I: Andrea Lorenz, Kieler Straße 18, 22769 Hamburg

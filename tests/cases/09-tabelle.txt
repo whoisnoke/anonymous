@@ -1,0 +1,6 @@
+Halterliste Flottenkunde – Stand 01.12.2026
+
+Kennzeichen;FIN;Halter;Anschrift;IBAN
+KI-NB 112;WF0XXXGCDX8L23456;Niklas Brandt;Holtenauer Str. 55, 24105 Kiel;DE34 2005 0550 1234 5678 90
+KI NB 113;VF1RFB00X61234567;Niklas Brandt;Holtenauer Str. 55, 24105 Kiel;DE34 2005 0550 1234 5678 90
+RD-JF 7;TMBJJ7NE4L0123456;Johanna Friedrichsen;Am Markt 2, 24768 Rendsburg;DE16 2175 0000 0987 6543 21

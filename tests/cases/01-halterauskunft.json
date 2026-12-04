@@ -1,0 +1,10 @@
+[
+  { "text": "FL-KM 482", "category": "KENNZEICHEN" },
+  { "text": "Wagner", "category": "PERSON" },
+  { "text": "WVWZZZ1KZ6W123456", "category": "FIN" },
+  { "text": "Jonas Petersen", "category": "PERSON" },
+  { "text": "Norderstraße 12, 24939 Flensburg", "category": "ADRESSE" },
+  { "text": "j.petersen@example.de", "category": "EMAIL" },
+  { "text": "0461 123456", "category": "TELEFON" },
+  { "text": "DE89 3704 0044 0532 0130 00", "category": "IBAN" }
+]

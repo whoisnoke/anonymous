@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Tobias Koch",
+    "category": "PERSON"
+  },
+  {
+    "text": "tobias.koch@autohaus-nord.example",
+    "category": "EMAIL"
+  },
+  {
+    "text": "FL-TK 300",
+    "category": "KENNZEICHEN"
+  },
+  {
+    "text": "Schneider",
+    "category": "PERSON"
+  },
+  {
+    "text": "Koch",
+    "category": "PERSON"
+  },
+  {
+    "text": "+49 461 9876-0",
+    "category": "TELEFON"
+  },
+  {
+    "text": "0151/22334455",
+    "category": "TELEFON"
+  },
+  {
+    "text": "Anna Schneider",
+    "category": "PERSON"
+  },
+  {
+    "text": "ANNA.SCHNEIDER@KREIS-SL.EXAMPLE",
+    "category": "EMAIL"
+  }
+]
